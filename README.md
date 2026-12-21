@@ -47,6 +47,8 @@ Plug in your offer and a CSV of leads. rainmaker scores each lead against your i
 
 A guest asks what to do in Prague. The front desk shows them a QR code that opens the catalogue on their phone. The guest requests a booking and receives a voucher after confirmation.
 
+Payment is made directly to the provider on the day. Any hotel referral share is agreed in the hotel’s contract. [Booking and payment terms ↗](https://www.waygo.cz/legal/terms)
+
 [See the front-desk flow ↗](https://www.waygo.cz/partner/reception) · [Browse experiences ↗](https://www.waygo.cz/discover)
 
 ### Leadora · Building Nomo
