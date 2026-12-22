@@ -108,6 +108,7 @@ A public starter that exposes NYC taxi zones as a staging view and defines check
 ### Recent activity
 
 <!--START_SECTION:activity-->
+1. 💪 Opened PR [#1](https://github.com/LiveFuller/LiveFuller/pull/1) in [LiveFuller/LiveFuller](https://github.com/LiveFuller/LiveFuller)
 <!--END_SECTION:activity-->
 
 ## Contact
